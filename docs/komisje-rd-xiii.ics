@@ -1095,6 +1095,29 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🌿 Komisja Zieleni i Ochrony Środowiska
+DTSTART;TZID=Europe/Warsaw:20261209T183000
+DTEND;TZID=Europe/Warsaw:20261209T193000
+DTSTAMP:20261203T160413Z
+UID:rdxiii-175971-31-2026@mikolaj90.github.io
+DESCRIPTION:Komisja Zieleni i Ochrony Środowiska Rady Dzielnicy XIII Podg
+ órze\nNumer posiedzenia: 31/2026\n\nZwołanie posiedzenia: https://www.bi
+ p.krakow.pl/zalaczniki/dokumenty/n/730072/karta\nStrona komisji: https://w
+ ww.bip.krakow.pl/?dok_id=175971&metka=1
+LOCATION:Rynek Podgórski 1\, Kraków
+URL:https://www.bip.krakow.pl/zalaczniki/dokumenty/n/730072/karta
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja jutro
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja za godzinę
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🧑‍🎓 Komisja Współpracy z Młodzieżą
 DTSTART;TZID=Europe/Warsaw:20261214T184500
 DTEND;TZID=Europe/Warsaw:20261214T194500
