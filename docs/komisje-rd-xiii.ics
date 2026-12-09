@@ -1003,6 +1003,29 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏗️ Komisja Infrastruktury
+DTSTART;TZID=Europe/Warsaw:20261207T170000
+DTEND;TZID=Europe/Warsaw:20261207T180000
+DTSTAMP:20261209T001706Z
+UID:rdxiii-175941-36-2026@mikolaj90.github.io
+DESCRIPTION:Komisja Infrastruktury Rady Dzielnicy XIII Podgórze\nNumer po
+ siedzenia: 36/2026\n\nZwołanie posiedzenia: https://www.bip.krakow.pl/zal
+ aczniki/dokumenty/n/730933/karta\nStrona komisji: https://www.bip.krakow.p
+ l/?dok_id=175941&metka=1
+LOCATION:Rynek Podgórski 1\, Kraków
+URL:https://www.bip.krakow.pl/zalaczniki/dokumenty/n/730933/karta
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja jutro
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja za godzinę
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:👩‍🏫 Komisja Edukacji
 DTSTART;TZID=Europe/Warsaw:20261207T180000
 DTEND;TZID=Europe/Warsaw:20261207T190000
@@ -1106,6 +1129,28 @@ DESCRIPTION:Komisja Zieleni i Ochrony Środowiska Rady Dzielnicy XIII Podg
  ww.bip.krakow.pl/?dok_id=175971&metka=1
 LOCATION:Rynek Podgórski 1\, Kraków
 URL:https://www.bip.krakow.pl/zalaczniki/dokumenty/n/730072/karta
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja jutro
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja za godzinę
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⚽ Komisja Sportu
+DTSTART;TZID=Europe/Warsaw:20261214T180000
+DTEND;TZID=Europe/Warsaw:20261214T190000
+DTSTAMP:20261209T001706Z
+UID:rdxiii-175968-27-2026@mikolaj90.github.io
+DESCRIPTION:Komisja Sportu Rady Dzielnicy XIII Podgórze\nNumer posiedzeni
+ a: 27/2026\n\nZwołanie posiedzenia: https://www.bip.krakow.pl/zalaczniki/
+ dokumenty/n/731104/karta\nStrona komisji: https://www.bip.krakow.pl/?dok_i
+ d=175968&metka=1
+URL:https://www.bip.krakow.pl/zalaczniki/dokumenty/n/731104/karta
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Komisja jutro
