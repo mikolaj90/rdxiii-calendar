@@ -1230,4 +1230,73 @@ DESCRIPTION:Komisja za godzinę
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👮‍♂️ Komisja Praworządności i Bezpieczeństwa
+DTSTART;TZID=Europe/Warsaw:20261228T200000
+DTEND;TZID=Europe/Warsaw:20261228T210000
+DTSTAMP:20261211T064541Z
+UID:rdxiii-175953-36-2026@mikolaj90.github.io
+DESCRIPTION:Komisja Praworządności i Bezpieczeństwa Rady Dzielnicy XIII
+  Podgórze\nNumer posiedzenia: 36/2026\n\nZwołanie posiedzenia: https://w
+ ww.bip.krakow.pl/zalaczniki/dokumenty/n/731677/karta\nStrona komisji: http
+ s://www.bip.krakow.pl/?dok_id=175953&metka=1
+LOCATION:Rynek Podgórski 1\, Kraków
+URL:https://www.bip.krakow.pl/zalaczniki/dokumenty/n/731677/karta
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja jutro
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja za godzinę
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎭 KiD
+DTSTART;TZID=Europe/Warsaw:20270118T181500
+DTEND;TZID=Europe/Warsaw:20270118T191500
+DTSTAMP:20261211T064541Z
+UID:rdxiii-175944-38-2027@mikolaj90.github.io
+DESCRIPTION:Komisja Kultury i Dialogu Rady Dzielnicy XIII Podgórze\nNumer
+  posiedzenia: 38/2027\n\nZwołanie posiedzenia: https://www.bip.krakow.pl/
+ zalaczniki/dokumenty/n/731716/karta\nStrona komisji: https://www.bip.krako
+ w.pl/?dok_id=175944&metka=1
+LOCATION:Rynek Podgórski 1\, Kraków
+URL:https://www.bip.krakow.pl/zalaczniki/dokumenty/n/731716/karta
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja jutro
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja za godzinę
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:👩‍🏫 Komisja Edukacji
+DTSTART;TZID=Europe/Warsaw:20270122T180000
+DTEND;TZID=Europe/Warsaw:20270122T190000
+DTSTAMP:20261211T064541Z
+UID:rdxiii-175938-37-2027@mikolaj90.github.io
+DESCRIPTION:Komisja Edukacji Rady Dzielnicy XIII Podgórze\nNumer posiedze
+ nia: 37/2027\n\nZwołanie posiedzenia: https://www.bip.krakow.pl/zalacznik
+ i/dokumenty/n/731713/karta\nStrona komisji: https://www.bip.krakow.pl/?dok
+ _id=175938&metka=1
+LOCATION:Rynek Podgórski 1\, Kraków
+URL:https://www.bip.krakow.pl/zalaczniki/dokumenty/n/731713/karta
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja jutro
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Komisja za godzinę
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
